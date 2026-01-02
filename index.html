@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CampusEvents Pro | Seminar Hall Booking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <h1>CampusEvents Pro</h1>
+    <p>College Seminar Hall Booking System</p>
+</header>
+
+<main class="container">
+
+    <!-- Booking Form -->
+    <section class="card">
+        <h2>📅 New Booking Request</h2>
+
+        <form id="bookingForm">
+            <div class="form-row">
+                <label>Seminar Hall</label>
+                <select id="hallName" required>
+                    <option value="">-- Select Hall --</option>
+                    <option value="Main Auditorium">Main Auditorium (500 Capacity)</option>
+                    <option value="Seminar Hall A">Seminar Hall A (100 Capacity)</option>
+                    <option value="Conference Room 1">Conference Room 1 (20 Capacity)</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label>Event Date</label>
+                <input type="date" id="eventDate" required>
+            </div>
+
+            <div class="form-row">
+                <label>Time Slot</label>
+                <select id="timeSlot" required>
+                    <option value="">-- Select Slot --</option>
+                    <option value="Morning (9AM - 12PM)">Morning (9AM - 12PM)</option>
+                    <option value="Afternoon (1PM - 4PM)">Afternoon (1PM - 4PM)</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-primary">Check Availability & Book</button>
+        </form>
+    </section>
+
+    <!-- Booking Table -->
+    <section class="card">
+        <h2>📊 Booking Records</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Hall</th>
+                    <th>Date</th>
+                    <th>Time Slot</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="bookingTableBody"></tbody>
+        </table>
+    </section>
+
+</main>
+
+<footer class="footer">
+    © 2026 CampusEvents Pro | Developed for College Project
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
